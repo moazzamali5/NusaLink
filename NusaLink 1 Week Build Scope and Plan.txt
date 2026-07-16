@@ -1,0 +1,163 @@
+NusaLink MVP
+1-Week Build Scope and Day-by-Day Development Plan
+Prepared for pilot execution planning
+• Practical verdict: a credible 1-week build is possible only as a reduced pilot MVP.
+• The fastest workable path is to ship onboarding, approval, directory discovery, and admin-
+facilitated introduction requests.
+• Automated matchmaking, advanced analytics, messaging, and deep ecosystem intelligence 
+should be deferred.
+1. 1-Week Build Scope
+Primary goal
+• Deliver a usable pilot that proves organizations can sign up, submit profiles, be approved by 
+admin, appear in a browsable directory, and request introductions.
+• Use admin-assisted matchmaking instead of automated recommendation logic during the first 
+week.
+Scope boundaries
+In Scope
+Out of Scope
+• Landing page
+• Automated match scoring engine
+• Register, login, password reset
+• Bookmarks
+• Organization onboarding form
+• In-app notifications center
+• Document upload
+• User-to-user chat
+• Admin approval and rejection workflow
+• Reviewer or partner role
+• Approved organization directory
+• Advanced analytics and reporting
+• Basic search and filters
+• AI recommendations
+• Organization detail page
+• Multi-language support
+• Request Introduction flow
+• API-first public architecture
+• Basic dashboard and email notifications
+• Production deployment
+What must work by the end of the week
+1. A user registers and verifies email.
+2. The user completes an organization profile and uploads verification documents.
+3. Admin reviews the submission and approves the organization.
+4. Approved organizations appear in the directory.
+5. Another approved user can search, open the profile, and request an introduction.
+6. Admin receives the request and manually facilitates next steps.
+2. Day-by-Day Development Plan
+Day 1 - Project setup and foundation
+Key tasks: 
+• Initialize Laravel project and connect database.
+• Set up authentication and role structure: user, admin, super admin.
+• Install and configure Filament admin.
+• Configure mail, file storage, and base layout.
+• Prepare development or staging environment.
+Expected deliverables: 
+- Working Laravel app
+- Authentication available
+- Admin panel accessible
+- Database and repo structure ready
+Day 2 - Organization onboarding and profile submission
+Key tasks: 
+• Build onboarding form with validation.
+• Create organization profile fields such as name, type, country, sector, size, website, offerings, 
+needs, collaboration interests, and target markets.
+• Add document upload support.
+• Add profile statuses: draft, submitted, under review, approved, rejected.
+• Create My Organization and Edit Profile pages.
+Expected deliverables: 
+- User can complete and submit profile
+- Documents upload successfully
+- Submission status visible
+Day 3 - Admin review and approval workflow
+Key tasks: 
+• Build pending approvals queue in admin.
+• Create review screen showing profile details and uploaded documents.
+• Add approve and reject actions with rejection reason field.
+• Send approval and rejection emails.
+• Log key admin actions for traceability.
+Expected deliverables: 
+- Admin can review submissions
+- Admin can approve or reject
+- Users receive status updates
+Day 4 - Directory, discovery, and organization detail pages
+Key tasks: 
+• Build approved organization directory.
+• Add filters for organization type, country, sector, and collaboration type.
+• Add keyword search.
+• Create organization detail page with core profile information.
+• Restrict directory visibility to approved profiles only.
+Expected deliverables: 
+- Directory page works
+- Filters and search work
+- Detail page is usable and clean
+Day 5 - Introduction request workflow
+Key tasks: 
+• Add Request Introduction button to profile page.
+• Create short request form with validation.
+• Prevent duplicate active requests where possible.
+• Store statuses such as pending, accepted, declined, and closed.
+• Build admin view to review introduction requests.
+Expected deliverables: 
+- Users can request introductions
+- Admin can see and manage requests
+- Statuses update correctly
+Day 6 - Dashboard, polish, notifications, and QA
+Key tasks: 
+• Build simple user dashboard showing profile status and request counts.
+• Build simple admin dashboard showing organization totals, pending approvals, approved 
+profiles, and request counts.
+• Configure email notifications for verification, approval, rejection, and intro requests.
+• Run end-to-end QA on critical flows.
+• Fix validation, authorization, and UX issues.
+Expected deliverables: 
+- Core flows are coherent
+- Major bugs resolved
+- System is demoable
+Day 7 - Deployment, seeding, and pilot readiness
+Key tasks: 
+• Deploy production build and run migrations.
+• Seed countries, sectors, organization types, and collaboration types.
+• Create first admin account and sample pilot profiles if needed.
+• Run smoke tests in production.
+• Prepare admin operating process and demo script.
+Expected deliverables: 
+- Live pilot MVP
+- Ready for onboarding and demo
+- Basic operational controls in place
+3. Delivery Priorities and Risks
+Feature priority
+Tier 1 - Must ship
+• Auth
+• Organization profile
+• Document upload
+• Admin approval
+• Directory
+• Search and filter
+• Intro request
+• Basic notifications
+• Deployment
+Tier 2 - Ship only if ahead of schedule
+• Basic opportunity board
+• Simple admin metrics
+• Dashboard polish
+• Audit logs UI
+Tier 3 - Defer
+• Auto-matching
+• Bookmarks
+• In-app notifications
+• Advanced analytics
+• Partner reviewer roles
+Main risks to control
+• Over-designing the frontend instead of shipping core workflow.
+• Trying to build automated matchmaking too early.
+• Making onboarding too long or complex.
+• Spending too much time polishing analytics and nonessential dashboards.
+• Changing scope mid-week.
+Recommended execution approach
+Build NusaLink in two layers. The first layer is the system layer: authentication, profiles, approvals, 
+directory, and introduction requests.
+The second layer is the operational layer: admin manually curates matches, facilitates 
+introductions, and curates opportunities.
+This keeps the build credible and launchable without pretending automation is ready before trust 
+and demand are validated.
+Final verdict: A 1-week version is possible only as a reduced, pilot-ready MVP focused on 
+onboarding, approvals, discovery, and admin-facilitated introductions.

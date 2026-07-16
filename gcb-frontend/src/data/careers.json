@@ -1,0 +1,524 @@
+{
+  "careers": [
+    {
+      "id": "rc_agric_equip",
+      "riasecCode": "RC",
+      "title": "Agricultural Equipment Operators",
+      "category": "Realistic",
+      "tasks": [
+        "Load and unload crops or containers of materials, manually or using conveyors, handtrucks, forklifts, or transfer augers.",
+        "Mix specified materials or chemicals, and dump solutions, powders, or seeds into planter or sprayer machinery.",
+        "Spray fertilizer or pesticide solutions to control insects, fungus and weed growth, and diseases, using hand sprayers.",
+        "Observe and listen to machinery operation to detect equipment malfunctions.",
+        "Manipulate controls to set, activate, and adjust mechanisms on machinery."
+      ]
+    },
+    {
+      "id": "rc_carpenters",
+      "riasecCode": "RC",
+      "title": "Carpenters",
+      "category": "Realistic",
+      "tasks": [
+        "Follow established safety rules and regulations and maintain a safe and clean environment.",
+        "Measure and mark cutting lines on materials, using a ruler, pencil, chalk, and marking gauge.",
+        "Assemble and fasten materials to make frameworks or props, using hand tools and wood screws, nails, dowel pins, or glue.",
+        "Study specifications in blueprints, sketches, or building plans to prepare project layout and determine dimensions and materials required.",
+        "Shape or cut materials to specified measurements, using hand tools, machines, or power saws."
+      ]
+    },
+    {
+      "id": "rcs_bus_drivers",
+      "riasecCode": "RCS",
+      "title": "Bus Drivers, School",
+      "category": "Realistic",
+      "tasks": [
+        "Comply with traffic regulations to operate vehicles in a safe and courteous manner.",
+        "Follow safety rules as students board and exit buses or cross streets near bus stops.",
+        "Check the condition of a vehicle's tires, brakes, windshield wipers, lights, oil, fuel, water, and safety equipment to ensure that everything is in working order.",
+        "Report any bus malfunctions or needed repairs.",
+        "Pick up and drop off students at regularly scheduled neighborhood locations, following strict time schedules."
+      ]
+    },
+    {
+      "id": "rce_cooks",
+      "riasecCode": "RCE",
+      "title": "Cooks, Restaurant",
+      "category": "Realistic",
+      "tasks": [
+        "Ensure food is stored and cooked at correct temperature by regulating temperature of ovens, broilers, grills, and roasters.",
+        "Inspect and clean food preparation areas, such as equipment, work surfaces, and serving areas, to ensure safe and sanitary food-handling practices.",
+        "Portion, arrange, and garnish food, and serve food to waiters or patrons.",
+        "Ensure freshness of food and ingredients by checking for quality, keeping track of old and new items, and rotating stock.",
+        "Season and cook food according to recipes or personal judgment and experience."
+      ]
+    },
+    {
+      "id": "rc_electricians",
+      "riasecCode": "RC",
+      "title": "Electricians",
+      "category": "Realistic",
+      "tasks": [
+        "Create construction or installation diagrams.",
+        "Thread wire or cable through ducts or conduits.",
+        "Repair electrical equipment.",
+        "Test electrical equipment or systems to ensure proper functioning.",
+        "Install electrical components, equipment, or systems."
+      ]
+    },
+    {
+      "id": "rc_plumbers",
+      "riasecCode": "RC",
+      "title": "Plumbers and Pipe Fitters",
+      "category": "Realistic",
+      "tasks": [
+        "Install plumbing or piping.",
+        "Maintain plumbing structures or fixtures.",
+        "Weld metal components.",
+        "Mark reference points on construction materials.",
+        "Measure materials or objects for installation or assembly."
+      ]
+    },
+    {
+      "id": "rce_police",
+      "riasecCode": "RCE",
+      "title": "Police and Patrol Officers",
+      "category": "Realistic",
+      "tasks": [
+        "Identify, pursue, and arrest suspects and perpetrators of criminal acts.",
+        "Provide for public safety by maintaining order, responding to emergencies, protecting people and property, enforcing motor vehicle and criminal laws, and promoting good community relations.",
+        "Record facts to prepare reports that document incidents and activities.",
+        "Render aid to accident survivors and other persons requiring first aid for physical injuries.",
+        "Review facts of incidents to determine if criminal act or statute violations were involved."
+      ]
+    },
+    {
+      "id": "rc_welders",
+      "riasecCode": "RC",
+      "title": "Welders, Cutters and Brazers",
+      "category": "Realistic",
+      "tasks": [
+        "Examine workpieces for defects and measure workpieces with straightedges or templates to ensure conformance with specifications.",
+        "Weld components in flat, vertical, or overhead positions.",
+        "Detect faulty operation of equipment or defective materials and notify supervisors.",
+        "Recognize, set up, and operate hand and power tools common to the welding trade.",
+        "Clean workpieces before welding and inspect work for quality."
+      ]
+    },
+    {
+      "id": "r_firefighters",
+      "riasecCode": "R",
+      "title": "Firefighters",
+      "category": "Realistic",
+      "tasks": [
+        "Rescue survivors from burning buildings, accident sites, and water hazards.",
+        "Dress with equipment such as fire-resistant clothing and breathing apparatus.",
+        "Assess fires and situations and report conditions to superiors to receive instructions, using two-way radios.",
+        "Move toward the source of a fire, using knowledge of types of fires, construction design, building materials, and physical layout of properties.",
+        "Respond to fire alarms and other calls for assistance, such as automobile and industrial accidents."
+      ]
+    },
+    {
+      "id": "rcs_baristas",
+      "riasecCode": "RCS",
+      "title": "Baristas",
+      "category": "Realistic",
+      "tasks": [
+        "Receive and process customer payments.",
+        "Prepare or serve hot or cold beverages, such as coffee, espresso drinks, blended coffees, or teas.",
+        "Take customer orders and convey them to other employees for preparation.",
+        "Clean or sanitize work areas, utensils, or equipment.",
+        "Describe menu items to customers, or suggest products that might appeal to them."
+      ]
+    },
+    {
+      "id": "rce_fast_food",
+      "riasecCode": "RCE",
+      "title": "Fast Food Workers",
+      "category": "Realistic",
+      "tasks": [
+        "Accept payment from customers, and make change as necessary.",
+        "Serve customers in eating places that specialize in fast service and inexpensive carry-out food.",
+        "Request and record customer orders, and compute bills, using cash registers, multi-counting machines, or pencil and paper.",
+        "Balance receipts and payments in cash registers.",
+        "Communicate with customers regarding orders, comments, and complaints."
+      ]
+    },
+    {
+      "id": "rc_construction",
+      "riasecCode": "RC",
+      "title": "Construction Laborers",
+      "category": "Realistic",
+      "tasks": [
+        "Tend pumps, compressors, or generators to provide power for tools, machinery, or equipment or to heat or move materials, such as asphalt.",
+        "Lubricate, clean, or repair machinery, equipment, or tools.",
+        "Signal equipment operators to facilitate alignment, movement, or adjustment of machinery, equipment, or materials.",
+        "Read plans, instructions, or specifications to determine work activities.",
+        "Measure, mark, or record openings or distances to layout areas where construction work will be performed."
+      ]
+    },
+    {
+      "id": "rc_hvac",
+      "riasecCode": "RC",
+      "title": "HVAC Technicians",
+      "category": "Realistic",
+      "tasks": [
+        "Install heating and cooling systems and equipment in buildings.",
+        "Diagnose problems with heating and cooling systems and determine the best solutions.",
+        "Repair or replace broken heating, ventilation, air conditioning, and refrigeration components.",
+        "Test electrical circuits and components for proper functioning, using test equipment.",
+        "Maintain records of all repairs and replacements made to systems."
+      ]
+    },
+    {
+      "id": "rc_mechanics",
+      "riasecCode": "RC",
+      "title": "Automotive Service Technicians",
+      "category": "Realistic",
+      "tasks": [
+        "Diagnose problems with vehicles and determine the best course of action.",
+        "Adjust and replace automobile parts including engines, transmissions, steering mechanisms, and brake systems.",
+        "Perform maintenance services on vehicles such as oil changes, lubrication, and tune-ups.",
+        "Identify problems using diagnostic tools and computerized equipment.",
+        "Write accurate work orders to document repairs and parts used."
+      ]
+    },
+    {
+      "id": "rcs_retail",
+      "riasecCode": "RCS",
+      "title": "Retail Sales Workers",
+      "category": "Realistic",
+      "tasks": [
+        "Greet customers and provide assistance in locating products.",
+        "Demonstrate merchandise and explain its features, qualities, and prices.",
+        "Process customer payments at checkout.",
+        "Stock goods on shelves and purchase displays.",
+        "Maintain a clean and orderly store environment."
+      ]
+    },
+    {
+      "id": "ci_web_developers",
+      "riasecCode": "CI",
+      "title": "Web Developers",
+      "category": "Investigative",
+      "tasks": [
+        "Write supporting code for Web applications or Web sites.",
+        "Design, build, or maintain Web sites, using authoring or scripting languages, content creation tools, management tools, and digital media.",
+        "Back up files from Web sites to local directories for instant recovery in case of problems.",
+        "Select programming languages, design tools, or applications.",
+        "Evaluate code to ensure that it is valid, is properly structured, meets industry standards, and is compatible with browsers, devices, or operating systems."
+      ]
+    },
+    {
+      "id": "rci_agric_inspectors",
+      "riasecCode": "RCI",
+      "title": "Agricultural Inspectors",
+      "category": "Investigative",
+      "tasks": [
+        "Inspect food products and processing procedures to determine whether products are safe to eat.",
+        "Interpret and enforce government acts and regulations and explain required standards to agricultural workers.",
+        "Inspect agricultural commodities or related operations, as well as fish or logging operations, for compliance with laws and regulations governing health, quality, and safety.",
+        "Label and seal graded products and issue official grading certificates.",
+        "Monitor the operations and sanitary conditions of slaughtering or meat processing plants."
+      ]
+    },
+    {
+      "id": "ic_systems_analysts",
+      "riasecCode": "IC",
+      "title": "Computer Systems Analysts",
+      "category": "Investigative",
+      "tasks": [
+        "Troubleshoot program and system malfunctions to restore normal functioning.",
+        "Provide staff and users with assistance solving computer-related problems, such as malfunctions and program problems.",
+        "Test, maintain, and monitor computer programs and systems, including coordinating the installation of computer programs and systems.",
+        "Use the computer in the analysis and solution of business problems, such as development of integrated production and inventory control and cost analysis systems.",
+        "Coordinate and link the computer systems within an organization to increase compatibility so that information can be shared."
+      ]
+    },
+    {
+      "id": "irc_lab_technicians",
+      "riasecCode": "IRC",
+      "title": "Medical and Clinical Laboratory Technicians",
+      "category": "Investigative",
+      "tasks": [
+        "Conduct chemical analyses of body fluids, such as blood or urine, using microscope or automatic analyzer to detect abnormalities or diseases and enter findings into computer.",
+        "Analyze the results of tests or experiments to ensure conformity to specifications, using special mechanical or electrical devices.",
+        "Set up, maintain, calibrate, clean, and test sterility of medical laboratory equipment.",
+        "Prepare standard volumetric solutions or reagents to be combined with samples, following standardized formulas or experimental procedures.",
+        "Collect blood or tissue samples from patients, observing principles of asepsis to obtain blood sample."
+      ]
+    },
+    {
+      "id": "isc_pharmacists",
+      "riasecCode": "ISC",
+      "title": "Pharmacists",
+      "category": "Investigative",
+      "tasks": [
+        "Review prescriptions to assure accuracy, to ascertain the needed ingredients, and to evaluate their suitability.",
+        "Assess the identity, strength, or purity of medications.",
+        "Provide information and advice regarding drug interactions, side effects, dosage, and proper medication storage.",
+        "Analyze prescribing trends to monitor patient compliance and to prevent excessive usage or harmful interactions.",
+        "Maintain records, such as pharmacy files, patient profiles, charge system files, inventories, control records for radioactive nuclei, or registries of poisons, narcotics, or controlled drugs."
+      ]
+    },
+    {
+      "id": "ir_veterinarians",
+      "riasecCode": "IR",
+      "title": "Veterinarians",
+      "category": "Investigative",
+      "tasks": [
+        "Treat sick or injured animals by prescribing medication, setting bones, dressing wounds, or performing surgery.",
+        "Inoculate animals against various diseases, such as rabies or distemper.",
+        "Examine animals to detect and determine the nature of diseases or injuries.",
+        "Collect body tissue, feces, blood, urine, or other body fluids for examination and analysis.",
+        "Operate diagnostic equipment, such as radiographic or ultrasound equipment, and interpret the resulting images."
+      ]
+    },
+    {
+      "id": "ir_soil_scientist",
+      "riasecCode": "IR",
+      "title": "Soil and Plant Scientists",
+      "category": "Investigative",
+      "tasks": [
+        "Communicate research or project results to other professionals or the public or teach related courses, seminars, or workshops.",
+        "Develop methods of conserving or managing soil that can be applied by farmers or forestry companies.",
+        "Provide information or recommendations to farmers or other landowners regarding ways in which they can best use land, promote plant growth, or avoid or correct problems such as erosion.",
+        "Conduct experiments to develop new or improved varieties of field crops, focusing on characteristics such as yield, quality, disease resistance, nutritional value, or adaptation to specific soils or climates.",
+        "Investigate soil problems or poor water quality to determine sources and effects."
+      ]
+    },
+    {
+      "id": "ic_data_analysts",
+      "riasecCode": "IC",
+      "title": "Data Analysts",
+      "category": "Investigative",
+      "tasks": [
+        "Collect, organize, and analyze large datasets using statistical methods.",
+        "Create visual representations of data to identify trends and patterns.",
+        "Develop and test hypotheses using data.",
+        "Prepare reports with findings and recommendations.",
+        "Use programming and statistical software to process data."
+      ]
+    },
+    {
+      "id": "ic_programmers",
+      "riasecCode": "IC",
+      "title": "Software Developers",
+      "category": "Investigative",
+      "tasks": [
+        "Design, develop, and test software applications and systems.",
+        "Write and test code for new programs and updates to existing programs.",
+        "Debug programs to detect and fix errors in code.",
+        "Create technical documentation for software and code.",
+        "Collaborate with other developers and clients to understand requirements and deliver solutions."
+      ]
+    },
+    {
+      "id": "ias_teachers",
+      "riasecCode": "IAS",
+      "title": "High School Teachers",
+      "category": "Investigative",
+      "tasks": [
+        "Prepare lesson plans and materials for assigned curriculum areas.",
+        "Teach academic subjects and critical thinking skills to students.",
+        "Evaluate student performance through tests, projects, and presentations.",
+        "Communicate with students and parents regarding progress and concerns.",
+        "Maintain classroom discipline and create a positive learning environment."
+      ]
+    },
+    {
+      "id": "is_research_scientists",
+      "riasecCode": "IS",
+      "title": "Research Scientists",
+      "category": "Investigative",
+      "tasks": [
+        "Conduct original investigations and research to develop or validate new products, theories, or processes.",
+        "Design and execute research protocols and experiments.",
+        "Analyze and interpret data from experiments using statistical methods.",
+        "Document research procedures and findings in detailed reports and publications.",
+        "Present research findings to academic and professional audiences."
+      ]
+    },
+    {
+      "id": "rac_floral_designers",
+      "riasecCode": "RAC",
+      "title": "Floral Designers",
+      "category": "Artistic",
+      "tasks": [
+        "Confer with clients regarding price and type of arrangement desired and the date, time, and place of delivery.",
+        "Select flora and foliage for arrangements, working with numerous combinations to synthesize and develop new creations.",
+        "Order and purchase flowers and supplies from wholesalers and growers.",
+        "Deliver arrangements to customers, or oversee employees responsible for deliveries.",
+        "Plan arrangement according to client's requirements, using knowledge of design and properties of materials, or select appropriate standard design pattern."
+      ]
+    },
+    {
+      "id": "ra_photographers",
+      "riasecCode": "RA",
+      "title": "Photographers",
+      "category": "Artistic",
+      "tasks": [
+        "Adjust apertures, shutter speeds, and camera focus according to a combination of factors, such as lighting, field depth, subject motion, film type, and film speed.",
+        "Create artificial light, using flashes and reflectors.",
+        "Determine desired images and picture composition, selecting and adjusting subjects, equipment, and lighting to achieve desired effects.",
+        "Transfer photographs to computers for editing, archiving, and electronic transmission.",
+        "Use traditional or digital cameras, along with a variety of equipment, such as tripods, filters, and flash attachments."
+      ]
+    },
+    {
+      "id": "a_graphic_designers",
+      "riasecCode": "A",
+      "title": "Graphic Designers",
+      "category": "Artistic",
+      "tasks": [
+        "Key information into computer equipment to create layouts for client or supervisor.",
+        "Review final layouts and suggest improvements, as needed.",
+        "Determine size and arrangement of illustrative material and copy, and select style and size of type.",
+        "Develop graphics and layouts for product illustrations, company logos, and Web sites.",
+        "Create designs, concepts, and sample layouts, based on knowledge of layout principles and esthetic design concepts."
+      ]
+    },
+    {
+      "id": "ai_writers",
+      "riasecCode": "AI",
+      "title": "Writers and Authors",
+      "category": "Artistic",
+      "tasks": [
+        "Develop original ideas and concepts for written works.",
+        "Research topics and conduct interviews to gather information.",
+        "Write and revise content based on feedback and editing suggestions.",
+        "Adapt works for different formats such as print, digital, or multimedia.",
+        "Promote published works through marketing and public appearances."
+      ]
+    },
+    {
+      "id": "ar_musicians",
+      "riasecCode": "AR",
+      "title": "Musicians",
+      "category": "Artistic",
+      "tasks": [
+        "Perform music for audiences at concerts, festivals, and events.",
+        "Practice and rehearse musical compositions regularly.",
+        "Collaborate with other musicians to produce concerts and recordings.",
+        "Adjust performances based on audience feedback and venue acoustics.",
+        "Maintain and repair musical instruments."
+      ]
+    },
+    {
+      "id": "ae_marketing_managers",
+      "riasecCode": "AE",
+      "title": "Marketing Managers",
+      "category": "Artistic",
+      "tasks": [
+        "Develop and implement marketing strategies and campaigns.",
+        "Create advertisements, promotional materials, and social media content.",
+        "Manage marketing budgets and analyze return on investment.",
+        "Conduct market research to identify trends and customer preferences.",
+        "Coordinate with sales and creative teams to launch campaigns."
+      ]
+    },
+    {
+      "id": "se_counselors",
+      "riasecCode": "SE",
+      "title": "Counselors",
+      "category": "Social",
+      "tasks": [
+        "Assess clients' mental health needs and develop treatment plans.",
+        "Provide individual, family, and group counseling services.",
+        "Help clients develop coping strategies and problem-solving skills.",
+        "Maintain detailed records of client sessions and progress.",
+        "Collaborate with other healthcare professionals to provide comprehensive care."
+      ]
+    },
+    {
+      "id": "sc_nurses",
+      "riasecCode": "SC",
+      "title": "Registered Nurses",
+      "category": "Social",
+      "tasks": [
+        "Assess patient health status and establish nursing diagnoses.",
+        "Implement nursing interventions and provide direct patient care.",
+        "Administer medications and medical treatments as prescribed.",
+        "Monitor patient vital signs and report changes to physicians.",
+        "Educate patients and families about health conditions and treatments."
+      ]
+    },
+    {
+      "id": "sar_social_workers",
+      "riasecCode": "SAR",
+      "title": "Social Workers",
+      "category": "Social",
+      "tasks": [
+        "Assess clients' social and personal needs and problems.",
+        "Connect clients with community resources and support services.",
+        "Advocate for clients' rights and interests within social systems.",
+        "Develop and implement intervention plans to address client needs.",
+        "Maintain confidentiality and detailed records of client interactions."
+      ]
+    },
+    {
+      "id": "see_teachers",
+      "riasecCode": "SEE",
+      "title": "Elementary School Teachers",
+      "category": "Social",
+      "tasks": [
+        "Prepare lesson plans and instructional materials for elementary students.",
+        "Implement creative teaching methods to engage students.",
+        "Assess student learning through observations, portfolios, and assessments.",
+        "Communicate regularly with parents about student progress.",
+        "Foster a supportive and inclusive classroom environment."
+      ]
+    },
+    {
+      "id": "es_managers",
+      "riasecCode": "ES",
+      "title": "General Managers",
+      "category": "Enterprising",
+      "tasks": [
+        "Plan, direct, and coordinate operational activities of departments.",
+        "Develop and implement organizational policies and procedures.",
+        "Monitor departmental performance and implement improvements.",
+        "Manage budgets and financial resources.",
+        "Oversee hiring, training, and development of staff."
+      ]
+    },
+    {
+      "id": "ec_accountants",
+      "riasecCode": "EC",
+      "title": "Accountants",
+      "category": "Enterprising",
+      "tasks": [
+        "Prepare and examine financial records and reports.",
+        "Ensure compliance with accounting standards and tax regulations.",
+        "Analyze financial information and provide recommendations to management.",
+        "Audit financial statements and transactions.",
+        "Use accounting software to record and process financial transactions."
+      ]
+    },
+    {
+      "id": "er_engineers",
+      "riasecCode": "ER",
+      "title": "Mechanical Engineers",
+      "category": "Enterprising",
+      "tasks": [
+        "Design mechanical equipment and systems.",
+        "Conduct tests and analyze data to evaluate designs.",
+        "Oversee manufacturing and assembly of products.",
+        "Prepare technical reports and design specifications.",
+        "Collaborate with other engineers and departments."
+      ]
+    },
+    {
+      "id": "ce_auditors",
+      "riasecCode": "CE",
+      "title": "Financial Auditors",
+      "category": "Conventional",
+      "tasks": [
+        "Examine financial records and transactions for accuracy.",
+        "Review compliance with accounting standards and regulations.",
+        "Identify discrepancies and recommend corrective actions.",
+        "Prepare audit reports and present findings to management.",
+        "Follow up on corrective actions and verify implementation."
+      ]
+    }
+  ]
+}

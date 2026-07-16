@@ -1,0 +1,1157 @@
+NusaLink MVP Technical Documentation  |  1
+NusaLink MVP
+Technical Documentation
+Full MVP specification for a Brunei-led China-ASEAN business matchmaking 
+platform
+Prepared for internal product, design, and development execution
+March 2026
+Product
+NusaLink
+Pilot Market
+Brunei Darussalam
+Core Users
+Startups, MSMEs, SMEs, investors, chambers, 
+corporates, and ecosystem enablers
+Build Objective
+Validate structured onboarding, trusted 
+discovery, and admin-assisted matchmaking
+NusaLink MVP Technical Documentation  |  2
+1. Document Overview
+1.1 Purpose
+This document defines the technical foundation for building the MVP of NusaLink, an online 
+matchmaking platform designed to connect MSMEs, SMEs, startups, investors, chambers, and 
+corporates across the China-ASEAN ecosystem, with Brunei as the pilot launch market.
+The MVP is intended to validate whether structured digital matchmaking can reduce discovery 
+friction, improve partner relevance, and accelerate cross-border business connections.
+1.2 MVP Objective
+The MVP should prove three things:
+1.
+Users can create structured profiles and clearly state what they offer and what they need.
+2.
+The platform can generate meaningful matches between organizations.
+3.
+Admins can review ecosystem activity, approve profiles, and facilitate introductions where 
+needed.
+1.3 MVP Scope
+
+Business matchmaking between startups, MSMEs, SMEs, investors, corporates, and support 
+organizations.
+
+Resource and opportunity discovery, such as programs, grants, partnerships, collaboration 
+requests, and ecosystem support channels.
+1.4 Out of Scope for MVP
+
+Built-in payments
+
+Complex AI recommendation engine
+
+Video conferencing
+
+In-platform contracts or e-signature
+
+Native mobile apps
+
+Multi-language real-time translation
+
+Full CRM automation
+
+Advanced analytics dashboards for external users
+
+Public marketplace monetization features
+2. Product Definition
+2.1 Product Summary
+NusaLink is a digital ecosystem platform where organizations can build structured business 
+profiles, indicate interests and partnership needs, discover relevant participants, access curated 
+opportunities, and receive admin-facilitated introductions where required.
+2.2 Target Launch Users
+
+Startups
+
+MSMEs
+
+SMEs
+
+Investors
+
+Chambers and associations
+NusaLink MVP Technical Documentation  |  3
+
+Corporates
+
+Ecosystem enablers such as innovation agencies, accelerators, and support organizations
+2.3 Pilot Geography
+
+Pilot market: Brunei Darussalam
+
+Platform orientation: China-ASEAN business collaboration
+3. User Roles and Permissions
+3.1 Organization User
+Represents a registered organization.
+
+Register account
+
+Create and edit organization profile
+
+Submit verification documents
+
+Browse approved profiles
+
+Search and filter matches
+
+Send and respond to connection requests
+
+Bookmark profiles and opportunities
+
+View basic communication history
+3.2 Admin
+Internal NusaLink operations team.
+
+View and manage all users
+
+Approve or reject registrations and profiles
+
+Moderate content
+
+Manage categories, sectors, countries, and opportunities
+
+Review connection activity
+
+Facilitate introductions manually
+
+Access dashboard and reporting
+3.3 Super Admin
+Technical and operational owner.
+
+All admin permissions
+
+Manage admin accounts and system configuration
+
+Manage platform settings, scoring weights, feature flags, and audit logs
+3.4 Reviewer or Ecosystem Partner (Optional MVP-lite role)
+A controlled partner role for government, chamber, or program manager. This role can be omitted 
+in phase 1 if it slows delivery.
+
+Review profiles assigned to them
+
+Recommend profiles for validation
+
+Submit notes for admin review
+NusaLink MVP Technical Documentation  |  4
+4. Functional Requirements
+4.1 Authentication and Account Management
+
+Register via email and password
+
+Verify email address
+
+Log in and log out securely
+
+Reset password
+
+Update account details
+
+Accept privacy policy and platform terms
+Recommended MVP constraint: email-password authentication first, with social login deferred.
+4.2 Organization Onboarding
+
+Organization name
+
+Organization type
+
+Country
+
+Year established
+
+Industry or sector
+
+Company size
+
+Business description
+
+Website and social links
+
+Contact person details
+
+What they offer
+
+What they seek
+
+Preferred markets
+
+Collaboration interests
+
+Supporting documents for verification
+Admin moderation states: Draft, Submitted, Under review, Approved, Rejected, Suspended.
+4.3 Organization Profiles
+
+Logo
+
+Organization name
+
+Country
+
+Sector
+
+Short description
+
+Key offerings
+
+Key needs
+
+Target partnership types
+
+Stage or business maturity
+
+Verification badge if approved
+4.4 Discovery and Search
+
+Browse profiles with filters such as organization type, country, sector, business stage, 
+partnership interest, market interest, and verification status
+
+Support keyword search
+
+Support filter combinations
+
+Sort by relevance or recency
+NusaLink MVP Technical Documentation  |  5
+4.5 Match Suggestions
+
+Use rules-based scoring instead of an AI-heavy engine
+
+Generate suggested matches list
+
+Show match score or relevance band
+
+Show reason tags such as same sector, market fit, investor interest, or supply chain relevance
+Example: a startup seeking a pilot customer in logistics should rank strongly against a logistics 
+corporate open to innovation partnerships.
+4.6 Connection Requests
+
+Send a connection request
+
+Include a short introduction note
+
+Accept or decline incoming requests
+
+View request status
+Statuses: Pending, Accepted, Declined, Cancelled, Archived.
+4.7 Admin-Facilitated Introductions
+
+Review strong potential matches
+
+Trigger a manual introduction workflow
+
+Record notes and introduction outcome
+This can be implemented as a basic internal workflow instead of a complex messaging system.
+4.8 Opportunities and Resources Module
+
+Admins can post funding calls, grant programs, accelerator programs, market access events, 
+partnership opportunities, and training or support programs
+
+Users can browse opportunities
+
+Users can filter by type, country, deadline, and sector
+
+Users can bookmark opportunities
+
+Users can express interest
+4.9 Notifications
+
+Email verification
+
+Profile approval or rejection
+
+Connection request received
+
+Connection request accepted or declined
+
+New relevant opportunity posted
+In-app notifications are optional. Email notifications are sufficient for MVP.
+4.10 Admin Dashboard
+
+Total users
+
+Approved organizations
+
+Pending approvals
+
+Total connection requests
+
+Acceptance rate
+
+Opportunity listings count
+
+Top sectors
+
+Top requested collaboration types
+NusaLink MVP Technical Documentation  |  6
+5. Non-Functional Requirements
+5.1 Performance
+
+Page load target below 3 seconds under MVP load
+
+Search results should return within 2 seconds for normal queries
+
+Support at least 500 to 1,000 registered organizations at MVP stage without architectural 
+rewrite
+5.2 Security
+
+Password hashing using a modern secure standard
+
+HTTPS enforced
+
+Input validation and output sanitization
+
+CSRF protection
+
+Rate limiting on login and key endpoints
+
+Role-based access control
+
+File upload validation
+
+Audit logging for admin actions
+5.3 Availability
+
+Target uptime for MVP: 99 percent or above with managed hosting
+
+Daily backups for database and uploaded files
+5.4 Scalability
+
+Modular service boundaries
+
+Clean API design
+
+Extensible database schema
+
+Background jobs for notifications and matching refresh
+5.5 Compliance and Privacy
+
+Privacy notice
+
+Terms of use
+
+Consent for storing organization and contact data
+
+Data retention and deletion procedure for account removal requests
+6. Proposed Tech Stack
+Since your web projects are built on Laravel, the MVP should align with that stack.
+6.1 Backend
+
+Laravel for the application backend and API layer
+
+Laravel Sanctum or session-based auth for secure authentication
+
+Laravel Queues for background jobs
+
+Laravel Notifications for email alerts
+6.2 Frontend
+
+Option A: Laravel Blade for fastest delivery and simpler admin integration
+
+Option B: Laravel plus Vue.js for a more app-like experience
+NusaLink MVP Technical Documentation  |  7
+
+Recommended for MVP: Laravel with Blade or Inertia.js, depending on internal team capability
+6.3 Database
+
+MySQL or PostgreSQL
+
+Recommended: MySQL if your deployment environment already uses it heavily
+6.4 Admin Panel
+
+Laravel Filament or a Laravel Nova-style approach
+
+Recommended: Filament for speed, clean admin UX, and rapid CRUD generation
+6.5 Infrastructure
+
+Linux-based cloud VPS or managed server
+
+Nginx
+
+PHP-FPM
+
+Managed database or self-hosted database with automated backup
+
+Object storage for documents if file volume grows
+6.6 Email Services
+
+SMTP provider or transactional email provider such as Postmark, SendGrid, or Mailgun
+6.7 Optional Services
+
+Meilisearch or Algolia later for advanced search
+
+Redis later for caching and queues
+
+MVP can start without Redis if infrastructure is kept simple
+7. High-Level System Architecture
+7.1 Logical Components
+
+Web frontend
+
+Application backend
+
+Authentication and authorization layer
+
+Match engine service layer
+
+Admin management layer
+
+Notification service
+
+Relational database
+
+File storage
+7.2 Architecture Flow
+
+User interacts with web app
+
+Requests are handled by the Laravel application
+
+Application reads and writes data to the relational database
+
+Background queue handles notifications and scheduled match refresh jobs
+
+Admin panel manages approval workflows and content
+7.3 Future-Ready Extension Points
+
+AI recommendations
+
+Chat or messaging
+NusaLink MVP Technical Documentation  |  8
+
+Payment and subscription billing
+
+Multi-country localization
+
+API integrations with chambers, agencies, or partner systems
+8. Core Data Model
+8.1 Main Entities
+users
+
+id
+
+name
+
+email
+
+password_hash
+
+role
+
+email_verified_at
+
+status
+
+created_at
+
+updated_at
+organizations
+
+id
+
+owner_user_id
+
+name
+
+slug
+
+logo_path
+
+organization_type_id
+
+country_id
+
+year_established
+
+company_size_id
+
+website
+
+linkedin_url
+
+short_description
+
+full_description
+
+verification_status
+
+approved_at
+
+created_at
+
+updated_at
+organization_profiles
+
+id
+
+organization_id
+
+sector_id or sector mapping relation
+
+business_stage_id
+
+target_markets
+
+offerings_text
+
+needs_text
+
+collaboration_types
+
+visibility_status
+
+published_at
+NusaLink MVP Technical Documentation  |  9
+organization_sectors
+
+id
+
+organization_id
+
+sector_id
+opportunities
+
+id
+
+title
+
+slug
+
+opportunity_type_id
+
+description
+
+country_id
+
+deadline_at
+
+status
+
+posted_by_admin_id
+
+created_at
+
+updated_at
+connection_requests
+
+id
+
+sender_organization_id
+
+receiver_organization_id
+
+message
+
+status
+
+responded_at
+
+created_at
+
+updated_at
+matches
+
+id
+
+organization_id
+
+matched_organization_id
+
+score
+
+score_band
+
+reason_summary
+
+generated_at
+bookmarks
+
+id
+
+user_id
+
+bookmarkable_type
+
+bookmarkable_id
+
+created_at
+verification_documents
+
+id
+
+organization_id
+
+file_path
+
+document_type
+
+review_status
+NusaLink MVP Technical Documentation  |  10
+
+reviewed_by
+
+reviewed_at
+admin_notes
+
+id
+
+entity_type
+
+entity_id
+
+note
+
+created_by
+
+created_at
+notifications_log
+
+id
+
+user_id
+
+type
+
+channel
+
+payload_json
+
+sent_at
+
+status
+8.2 Supporting Lookup Tables
+
+countries
+
+sectors
+
+organization_types
+
+company_sizes
+
+business_stages
+
+collaboration_types
+
+opportunity_types
+8.3 Suggested Relationship Notes
+
+One user may manage one or more organizations later, but MVP can restrict to one primary 
+organization per account.
+
+Organizations can have multiple sectors.
+
+Organizations can have multiple collaboration interests.
+
+Matches can be regenerated periodically.
+9. Matching Logic for MVP
+9.1 Purpose
+Provide relevant organization-to-organization suggestions without requiring machine learning in 
+phase 1.
+9.2 Matching Inputs
+
+Organization type
+
+Sector overlap or complement
+
+Offerings
+
+Needs
+
+Target countries and markets
+NusaLink MVP Technical Documentation  |  11
+
+Collaboration types
+
+Business stage relevance
+
+Admin priority tags
+9.3 Example Scoring Model
+Criteria
+Weight
+Offer and need complementarity
+35
+Sector relevance
+20
+Target market match
+15
+Collaboration type fit
+15
+Stage compatibility
+10
+Verified status bonus
+5
+9.4 Matching Process
+4. Exclude same organization and inactive profiles
+5.
+Compare organization profile vectors or tagged fields
+6.
+Calculate weighted score
+7.
+Save top ranked matches
+8.
+Refresh on profile updates or scheduled daily job
+9.5 Reason Tags
+
+Seeking market access in same country
+
+Investor and startup fit
+
+Corporate innovation interest
+
+Same industry focus
+
+Complementary supply and demand
+10. User Journeys
+10.1 Organization Registration Journey
+9.
+User signs up
+10. User verifies email
+11. User completes organization onboarding form
+12. User uploads supporting documents
+13. Admin reviews submission
+14. Organization profile is approved
+15. User receives approval email and gains discovery access
+10.2 Match Discovery Journey
+16. Approved user logs in
+17. User lands on dashboard
+NusaLink MVP Technical Documentation  |  12
+18. User sees suggested matches and filters
+19. User opens a profile
+20. User sends connection request
+21. Receiver reviews and accepts or declines
+22. Admin may facilitate follow-up if needed
+10.3 Opportunity Discovery Journey
+23. User browses opportunities page
+24. User filters by sector, deadline, geography, and type
+25. User bookmarks relevant opportunities
+26. User expresses interest or follows an external link
+11. API and Module Design
+11.1 MVP Module List
+
+Authentication Module
+
+User Account Module
+
+Organization Module
+
+Discovery Module
+
+Match Module
+
+Connection Request Module
+
+Opportunity Module
+
+Notification Module
+
+Admin Module
+11.2 Sample API Endpoints
+Authentication
+
+POST /api/register
+
+POST /api/login
+
+POST /api/logout
+
+POST /api/forgot-password
+
+POST /api/reset-password
+Organization
+
+GET /api/organization/me
+
+POST /api/organization
+
+PUT /api/organization/{id}
+
+POST /api/organization/{id}/documents
+
+GET /api/organizations/{slug}
+Discovery
+
+GET /api/organizations
+
+GET /api/organizations/suggested
+
+GET /api/organizations/filters
+Connections
+
+POST /api/connection-requests
+NusaLink MVP Technical Documentation  |  13
+
+GET /api/connection-requests/incoming
+
+GET /api/connection-requests/outgoing
+
+PATCH /api/connection-requests/{id}
+Opportunities
+
+GET /api/opportunities
+
+GET /api/opportunities/{slug}
+
+POST /api/opportunities/{id}/bookmark
+Admin
+
+GET /api/admin/dashboard
+
+GET /api/admin/organizations/pending
+
+PATCH /api/admin/organizations/{id}/approve
+
+PATCH /api/admin/organizations/{id}/reject
+
+POST /api/admin/opportunities
+11.3 API Design Principles
+
+Version endpoints from the start if using a public API style
+
+Return standard JSON responses
+
+Use a consistent validation error format
+
+Apply authorization middleware by role
+12. UI Pages Required for MVP
+Public Pages
+
+Landing page
+
+About page
+
+Contact page
+
+Login page
+
+Register page
+
+Terms and privacy pages
+Authenticated User Pages
+
+User dashboard
+
+My organization profile
+
+Edit organization profile
+
+Discover organizations
+
+Organization detail page
+
+Suggested matches page
+
+Connection requests page
+
+Opportunities list page
+
+Opportunity detail page
+
+Saved bookmarks page
+
+Account settings page
+Admin Pages
+
+Admin login
+
+Admin dashboard
+NusaLink MVP Technical Documentation  |  14
+
+Pending organization approvals
+
+Approved organizations management
+
+Opportunities management
+
+Category and lookup management
+
+Connection monitoring
+
+Audit logs
+13. Security Controls
+13.1 Application Security
+
+Enforce strong password rules
+
+Email verification before approval
+
+Server-side validation for all forms
+
+Sanitized rich text inputs if any
+
+Secure file upload MIME and extension checks
+
+Access control middleware for all protected routes
+13.2 Admin Security
+
+Separate admin middleware and route group
+
+Optional 2FA for admin accounts
+
+Audit trail of approvals, rejections, and edits
+13.3 Data Protection
+
+Encrypt sensitive data where needed
+
+Protect backups and control access
+
+Collect only minimal personal contact information in MVP
+14. DevOps and Deployment Requirements
+14.1 Environments
+
+Local development
+
+Staging
+
+Production
+14.2 Deployment Pipeline
+
+Push to repository
+
+Run automated tests
+
+Deploy to staging
+
+Run smoke checks
+
+Manual approval to production
+14.3 Minimum CI Tasks
+
+PHP linting
+
+Unit tests
+
+Feature tests for critical journeys
+
+Database migration validation
+NusaLink MVP Technical Documentation  |  15
+14.4 Logging and Monitoring
+
+Application error logging
+
+Failed job monitoring
+
+Email delivery monitoring
+
+Uptime monitoring
+15. Testing Strategy
+15.1 Unit Tests
+
+Matching score calculation
+
+Validation rules
+
+Permission logic
+
+Notification triggers
+15.2 Feature Tests
+
+Registration and email verification
+
+Organization profile submission
+
+Admin approval flow
+
+Search and filtering
+
+Sending and responding to connection requests
+
+Opportunity browsing
+15.3 UAT Scenarios
+
+Onboarding is easy to complete
+
+Match quality is useful enough for pilot
+
+Admin review workflow is manageable
+
+Opportunity listing is clear and valuable
+16. MVP Release Plan
+Phase 1: Foundation
+
+Project setup
+
+Authentication
+
+Core database schema
+
+Admin panel setup
+
+Basic landing pages
+Phase 2: Core Profiles and Approval
+
+Organization onboarding
+
+Document upload
+
+Approval workflow
+
+Public and user profile pages
+Phase 3: Discovery and Matching
+
+Search and filters
+
+Suggested matches
+NusaLink MVP Technical Documentation  |  16
+
+Connection request system
+Phase 4: Opportunities and Notifications
+
+Opportunity module
+
+Email notifications
+
+Dashboard metrics
+Phase 5: QA and Pilot Launch
+
+UAT
+
+Bug fixes
+
+Seed pilot organizations
+
+Launch in controlled pilot
+17. Suggested Team Structure for MVP Build
+17.1 Minimum Delivery Team
+
+1 Product lead or founder
+
+1 Laravel full-stack developer
+
+1 UI or UX designer
+
+1 QA or operations support
+
+1 ecosystem operations admin for onboarding and profile review
+If resources are limited, one strong full-stack Laravel developer with founder-led product 
+management can still build the MVP, but delivery risk is higher.
+18. Acceptance Criteria for MVP Launch
+
+Users can register and verify their email.
+
+Organizations can create and submit profiles.
+
+Admin can approve and reject profiles.
+
+Approved users can browse and search profiles.
+
+The system can generate suggested matches.
+
+Users can send and respond to connection requests.
+
+Admin can publish opportunities.
+
+Core notifications are functioning.
+
+Admin dashboard shows basic operational metrics.
+
+Security, backups, and logs are in place.
+19. Future Roadmap After MVP
+
+AI-enhanced recommendations
+
+Messaging or chat
+
+Subscription plans and billing
+
+CRM-style lead and relationship tracking
+
+Event matchmaking and meeting scheduling
+
+Multi-language support
+
+Multi-country ecosystem portals
+
+API integration with chambers, agencies, and partner databases
+
+Analytics dashboards for external organizations
+NusaLink MVP Technical Documentation  |  17
+20. Implementation Notes for Decision-Makers
+
+Manual quality control over full automation
+
+Structured forms over unstructured profiles
+
+Rules-based matching over complex AI
+
+Admin-assisted trust building over open public access
+
+Pilot learnings over feature expansion
+This approach keeps the MVP lean, credible, and executable within an early-stage environment 
+while still being strong enough to demonstrate market value.
+21. Recommended Build Decision
+21.1 Recommended MVP Build Stack
+
+Laravel
+
+Blade or Inertia.js
+
+Filament Admin
+
+MySQL
+
+Queue-based email notifications
+
+VPS or managed cloud deployment
+21.2 Recommended Product Strategy
+Build the first version as a trust-first matchmaking platform rather than a fully automated 
+marketplace. That is more realistic for Brunei pilot validation and gives NusaLink a stronger 
+operating model for the China-ASEAN ecosystem.
+22. Appendix: Sample Matchmaking Fields
+22.1 Organization Offers
+
+Products
+
+Services
+
+Technology
+
+Investment capital
+
+Distribution network
+
+Mentorship
+
+Market access
+
+Procurement opportunity
+22.2 Organization Needs
+
+Funding
+
+Customers
+
+Pilot partners
+
+Suppliers
+
+Technology partners
+
+Distributors
+
+Government support
+
+Cross-border market access
+NusaLink MVP Technical Documentation  |  18
+22.3 Collaboration Types
+
+Investor matchmaking
+
+B2B partnership
+
+Distribution partnership
+
+Pilot project
+
+Procurement opportunity
+
+Joint venture exploration
+
+Accelerator support
+
+Export readiness support
+23. Final Technical Positioning Statement
+NusaLink MVP should be engineered as a modular, secure, Laravel-based platform that enables 
+trusted organization onboarding, structured ecosystem discovery, rules-based matchmaking, and 
+admin-facilitated business introductions for the Brunei-led China-ASEAN pilot market.

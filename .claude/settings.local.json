@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"d:\\\\Program Files\\\\VS Projects\\\\NusaLink\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(grep -E \"^d|package|requirements|\\\\.py$\")",
+      "Bash(xargs wc -l)",
+      "Bash(node -e ' *)",
+      "Bash(npm install *)"
+    ]
+  }
+}

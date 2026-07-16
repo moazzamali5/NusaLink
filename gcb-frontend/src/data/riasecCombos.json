@@ -1,0 +1,238 @@
+{
+  "combos": {
+    "RIA": {
+      "title": "The Inventive Creator",
+      "description": "You enjoy hands-on work that also requires problem-solving and a touch of creativity. You like figuring out how things work and improving them.",
+      "traits": ["Practical", "analytical", "inventive"],
+      "workEnvironment": "Engineering, architecture, landscaping design, or any field that blends technical skill with creative design."
+    },
+    "RAE": {
+      "title": "The Independent Builder",
+      "description": "You love creating tangible products, but you also want to sell them or run your own shop. You are a maker with an entrepreneurial spirit.",
+      "traits": ["Practical", "creative", "ambitious"],
+      "workEnvironment": "Self-employed contractor, craft business owner, landscaping entrepreneur."
+    },
+    "RCE": {
+      "title": "The Efficient Operator",
+      "description": "You are a hands-on worker who values efficiency and structure, but you are also motivated to move up and take on responsibility. You keep the machinery of business running smoothly.",
+      "traits": ["Practical", "organized", "ambitious"],
+      "workEnvironment": "Logistics coordination, supply chain management, manufacturing supervision, or trucking fleet management."
+    },
+    "RAC": {
+      "title": "The Precision Artisan",
+      "description": "You enjoy creating things with your hands, but you also like structure and precision. You prefer crafts that require following a specific pattern or blueprint.",
+      "traits": ["Hands-on", "creative", "organized"],
+      "workEnvironment": "Cabinet making, stained glass artistry, pastry chef, or jewelry making."
+    },
+    "RIS": {
+      "title": "The Technical Helper",
+      "description": "You enjoy solving technical problems, but you also like helping or teaching others. You might be the person who loves explaining complex machines or processes to people.",
+      "traits": ["Hands-on", "logical", "helpful"],
+      "workEnvironment": "Physical therapy, nursing (technical side), firefighting, or trade instruction."
+    },
+    "RIE": {
+      "title": "The Technical Manager",
+      "description": "You like working with tools and data, but you are also motivated to lead projects and persuade others. You see the business potential in technical products.",
+      "traits": ["Practical", "analytical", "ambitious"],
+      "workEnvironment": "Engineering management, industrial production, construction supervision, or technical sales."
+    },
+    "RIC": {
+      "title": "The Precision Specialist",
+      "description": "You are highly detail-oriented and enjoy working with data, systems, or tools that require accuracy. You prefer structure and clear procedures.",
+      "traits": ["Precise", "logical", "organized"],
+      "workEnvironment": "Drafting, surveying, computer support, quality control, or data analysis."
+    },
+    "RSE": {
+      "title": "The Hands-on Leader",
+      "description": "You are active and outgoing. You enjoy being outdoors or working with your hands, but you also like leading teams and motivating people, often in a physical environment.",
+      "traits": ["Energetic", "friendly", "persuasive"],
+      "workEnvironment": "Fitness training, coaching, park supervision, or law enforcement."
+    },
+    "RSC": {
+      "title": "The Service Organizer",
+      "description": "You enjoy practical tasks and helping people, but you also like order and routine. You thrive in environments where you provide a specific service in an efficient way.",
+      "traits": ["Practical", "caring", "efficient"],
+      "workEnvironment": "Dental hygiene, opticianry, paramedic services, or culinary arts."
+    },
+    "ICR": {
+      "title": "The Data Technician",
+      "description": "You enjoy working with data and systems, but you prefer hands-on applications rather than abstract theory. You troubleshoot and maintain complex information systems.",
+      "traits": ["Analytical", "precise", "practical"],
+      "workEnvironment": "IT support, network administration, data center technician, or medical laboratory technology."
+    },
+    "IAS": {
+      "title": "The Humanistic Researcher",
+      "description": "You are fascinated by human nature and complex ideas, and you feel compelled to share what you learn to help others understand themselves or the world better.",
+      "traits": ["Curious", "creative", "empathetic"],
+      "workEnvironment": "Anthropology, sociology, academic professor (humanities), or educational psychology."
+    },
+    "IAR": {
+      "title": "The Scientific Designer",
+      "description": "You are a deep thinker who loves to explore ideas, but you also need to create or build things to test those ideas. You bridge the gap between theory and tangible creation.",
+      "traits": ["Curious", "creative", "practical"],
+      "workEnvironment": "Research science, medical illustration, forensic science, or product design."
+    },
+    "IER": {
+      "title": "The Applied Inventor",
+      "description": "You are an idea person, but you are also driven to bring those ideas to market and build them. You combine R&D with business acumen.",
+      "traits": ["Intellectual", "persuasive", "practical"],
+      "workEnvironment": "Engineering (product development), patent law, biomedical engineering, or tech entrepreneurship."
+    },
+    "ISE": {
+      "title": "The Persuasive Expert",
+      "description": "You love learning and solving complex problems, but you are also skilled at communicating those solutions to others and convincing them of your ideas.",
+      "traits": ["Analytical", "helpful", "persuasive"],
+      "workEnvironment": "Psychology, medicine (doctor/patient-facing), consulting, or higher education administration."
+    },
+    "IES": {
+      "title": "The Research Leader",
+      "description": "You use your intellectual curiosity to drive projects forward and lead teams. You enjoy the strategy of research and development.",
+      "traits": ["Intellectual", "ambitious", "collaborative"],
+      "workEnvironment": "Research and development management, biotechnology, pharmaceutical sales, or medical liaison."
+    },
+    "ASR": {
+      "title": "The Community Artist",
+      "description": "You are expressive and love helping people, but you also enjoy tangible, hands-on creation. You likely use art or design as a form of therapy or community service.",
+      "traits": ["Creative", "empathetic", "hands-on"],
+      "workEnvironment": "Art therapy, music therapy, landscape architecture, or teaching arts and crafts."
+    },
+    "ARI": {
+      "title": "The Design Engineer",
+      "description": "You want to build things that are not only functional but also aesthetically pleasing. You solve engineering problems with a designer's eye.",
+      "traits": ["Creative", "hands-on", "analytical"],
+      "workEnvironment": "Industrial design, architecture, video game design (technical artist), or landscape architecture."
+    },
+    "AER": {
+      "title": "The Commercial Artist",
+      "description": "You are highly creative, but you are also driven to sell your vision and bring it to life in a tangible way. You understand the business of art.",
+      "traits": ["Expressive", "ambitious", "practical"],
+      "workEnvironment": "Advertising, architecture, fashion design, or interior decorating."
+    },
+    "AIS": {
+      "title": "The Expressive Scholar",
+      "description": "You love deep knowledge and research, but you express your findings through writing, teaching, or storytelling. You make complex ideas accessible.",
+      "traits": ["Creative", "intellectual", "communicative"],
+      "workEnvironment": "Author (sci-fi/historical), documentary filmmaking, museum curator, or journalist."
+    },
+    "AEC": {
+      "title": "The Creative Producer",
+      "description": "You have a vision and the drive to sell it, but you also have the organizational skills to manage budgets, timelines, and logistics to make it happen.",
+      "traits": ["Creative", "ambitious", "organized"],
+      "workEnvironment": "Film production, event planning (creative events), art gallery management, or creative directing."
+    },
+    "AIC": {
+      "title": "The Detailed Creator",
+      "description": "You have a creative vision, but you also have the patience and organizational skills to execute it with precision. You pay attention to the fine details.",
+      "traits": ["Creative", "analytical", "precise"],
+      "workEnvironment": "Graphic design, web development, photography, or editorial layout."
+    },
+    "SRA": {
+      "title": "The Healing Artist",
+      "description": "You are compassionate and hands-on, and you use creative activities to help people heal or express themselves.",
+      "traits": ["Caring", "practical", "expressive"],
+      "workEnvironment": "Occupational therapy, recreational therapy, dance/movement therapy, or special education."
+    },
+    "SEC": {
+      "title": "The Community Organizer",
+      "description": "You are warm, persuasive, and highly organized. You love planning events or running programs that help people, ensuring everything runs smoothly.",
+      "traits": ["Friendly", "persuasive", "efficient"],
+      "workEnvironment": "Event planning, non-profit management, fundraising, or school administration."
+    },
+    "SRI": {
+      "title": "The Analytical Helper",
+      "description": "You want to help people, but you do so by investigating problems, gathering data, and applying technical solutions to improve their quality of life.",
+      "traits": ["Caring", "practical", "analytical"],
+      "workEnvironment": "Public health, epidemiology, rehabilitation counseling, or social work (policy focus)."
+    },
+    "ESC": {
+      "title": "The Community Advocate",
+      "description": "You are passionate about causes and leading people, but you are also skilled at organizing, fundraising, and managing the behind-the-scenes operations of a non-profit or community group.",
+      "traits": ["Empathetic", "persuasive", "organized"],
+      "workEnvironment": "Non-profit management, volunteer coordination, political campaigning, or fundraising."
+    },
+    "SER": {
+      "title": "The Action-Oriented Helper",
+      "description": "You are outgoing and compassionate, but you prefer active, hands-on helping rather than sitting in an office. You lead people through physical activity or direct action.",
+      "traits": ["Energetic", "friendly", "practical"],
+      "workEnvironment": "Coaching, personal training, outdoor guiding, or police/community relations."
+    },
+    "SIA": {
+      "title": "The Insightful Helper",
+      "description": "You are deeply interested in understanding human behavior and helping people, but you do so through a creative or intellectual lens (like writing or counseling).",
+      "traits": ["Caring", "curious", "expressive"],
+      "workEnvironment": "Counseling, psychology, speech therapy, or journalism (human-interest focus)."
+    },
+    "SRC": {
+      "title": "The Practical Caregiver",
+      "description": "You are compassionate and want to help people, but you prefer providing concrete, hands-on services in a structured environment.",
+      "traits": ["Caring", "practical", "reliable"],
+      "workEnvironment": "Nursing, physical therapy assistance, childcare, or occupational therapy."
+    },
+    "ECS": {
+      "title": "The People-Oriented Manager",
+      "description": "You are driven, organized, and excellent with people. You enjoy leading a team, managing schedules, and ensuring customer satisfaction.",
+      "traits": ["Ambitious", "organized", "friendly"],
+      "workEnvironment": "Retail management, banking (customer service), hospitality management, or office supervision."
+    },
+    "ERI": {
+      "title": "The Technical Entrepreneur",
+      "description": "You love selling and leading, but your expertise lies in technical fields. You are the classic founder of a hardware or engineering startup.",
+      "traits": ["Ambitious", "practical", "analytical"],
+      "workEnvironment": "Small business owner (contracting/construction), sales engineer, or entrepreneur."
+    },
+    "EIC": {
+      "title": "The Strategic Analyst",
+      "description": "You are ambitious and interested in business strategy, but you base your decisions on hard data and detailed analysis.",
+      "traits": ["Persuasive", "analytical", "precise"],
+      "workEnvironment": "Business analytics, finance, stockbroking, or management consulting."
+    },
+    "EAS": {
+      "title": "The Charismatic Promoter",
+      "description": "You are a natural salesperson, but you sell ideas, lifestyles, or experiences. You use your charm and creativity to connect with people on an emotional level.",
+      "traits": ["Persuasive", "creative", "outgoing"],
+      "workEnvironment": "Public relations, talent agent, marketing (creative campaigns), or luxury brand sales."
+    },
+    "ESR": {
+      "title": "The Hands-on Seller",
+      "description": "You are outgoing and persuasive, but you prefer selling tangible, physical products rather than abstract ideas. You like being active and on your feet.",
+      "traits": ["Energetic", "friendly", "practical"],
+      "workEnvironment": "Real estate, retail sales, flight attending, or automotive sales."
+    },
+    "CRS": {
+      "title": "The Dependable Assistant",
+      "description": "You are organized, practical, and enjoy supporting others. You thrive in roles where you can help a team run efficiently behind the scenes.",
+      "traits": ["Precise", "practical", "helpful"],
+      "workEnvironment": "Medical records, administrative assisting, library science, or data entry."
+    },
+    "CIS": {
+      "title": "The Quality of Life Organizer",
+      "description": "You enjoy working with data and systems, but you apply these skills to help people directly, often in healthcare or social services, by managing their records or benefits.",
+      "traits": ["Organized", "analytical", "helpful"],
+      "workEnvironment": "Health information management, medical billing, insurance adjusting, or benefits coordination."
+    },
+    "CRE": {
+      "title": "The Operations Manager",
+      "description": "You are the backbone of practical operations. You love creating systems for physical workflows, managing inventory, and ensuring that the hands-on part of the business is profitable and organized.",
+      "traits": ["Precise", "practical", "efficient"],
+      "workEnvironment": "Operations management, facilities management, inventory control, or procurement."
+    },
+    "CSE": {
+      "title": "The Organized Host",
+      "description": "You are detail-oriented and efficient, but you genuinely enjoy interacting with people and making them feel welcome. You run a tight ship with a smile.",
+      "traits": ["Organized", "friendly", "efficient"],
+      "workEnvironment": "Front desk management, medical office administration, flight attending, or hotel concierge."
+    },
+    "CEA": {
+      "title": "The Aesthetic Organizer",
+      "description": "You love structure and efficiency, but you also have a strong sense of style and design. You organize beautiful spaces or visually appealing data.",
+      "traits": ["Organized", "ambitious", "creative"],
+      "workEnvironment": "Visual merchandising, window dressing, interior design (commercial), or data visualization."
+    },
+    "CIE": {
+      "title": "The Systems Organizer",
+      "description": "You love order and efficiency, but you also enjoy analyzing systems to make them better and more profitable. You are the person who organizes chaos into a streamlined process.",
+      "traits": ["Organized", "analytical", "efficient"],
+      "workEnvironment": "Accounting, logistics, operations management, or compliance officer."
+    }
+  }
+}

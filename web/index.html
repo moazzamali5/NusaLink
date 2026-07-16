@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NusaLink MVP - Pilot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img src="images/logo.jpeg" alt="NusaLink" class="logo"/>NusaLink</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#plan">1-week MVP</a>
+      <a href="#auth" id="authBtn">Sign In</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <h1>NusaLink Business Matchmaking</h1>
+      <p>Brunei-led China-ASEAN digital ecosystem: onboarding, approval, discovery, and admin-facilitated introductions.</p>
+      <button id="signupBtn">Start your organization profile (Demo)</button>
+    </section>
+
+    <section id="features">
+      <h2>Core MVP Features</h2>
+      <ul>
+        <li>User registration + email verification (demo flow)</li>
+        <li>Organization onboarding + document upload (UI stub)</li>
+        <li>Admin approval queue + status tracking</li>
+        <li>Search & filter approved directory</li>
+        <li>Connection requests and status updates</li>
+        <li>Notifications and basic dashboards</li>
+      </ul>
+    </section>
+
+    <section id="plan">
+      <h2>1-Week Build Plan</h2>
+      <ol>
+        <li>Day 1: setup, auth, roles, structure</li>
+        <li>Day 2: onboarding forms + profile data</li>
+        <li>Day 3: admin approve/reject workflow</li>
+        <li>Day 4: approved directory + search</li>
+        <li>Day 5: intro requests</li>
+        <li>Day 6: dashboard + QA</li>
+        <li>Day 7: deploy + seeding</li>
+      </ol>
+    </section>
+
+    <section id="auth" class="box">
+      <h2>Quick auth demo</h2>
+      <div id="authState">Not signed in</div>
+      <div class="form-grid">
+        <input type="email" id="email" placeholder="Email" />
+        <input type="password" id="password" placeholder="Password" />
+        <button id="login">Login</button>
+        <button id="register">Register</button>
+      </div>
+      <p id="msg"></p>
+    </section>
+
+    <section id="directory" class="box">
+      <h2>Approved organization directory (UI prototype)</h2>
+      <div class="filter-row">
+        <input id="filterCountry" placeholder="Country" type="text" />
+        <input id="filterSector" placeholder="Sector" type="text" />
+        <button id="filterBtn">Filter</button>
+      </div>
+      <div id="results"></div>
+    </section>
+
+    <section id="requests" class="box">
+      <h2>Connection request demo</h2>
+      <button id="sendRequest">Send sample connection request</button>
+      <p id="requestStatus"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 NusaLink MVP | For pilot execution</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
